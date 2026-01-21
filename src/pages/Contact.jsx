@@ -8,7 +8,7 @@ const ContactSection = () => {
         message: '',
     });
 
-    const whatsappNumber = '234800278624'; // ← REPLACE with your real number (international format, digits only)
+    const whatsappNumber = '2348109531430'; 
 
     const handleChange = (e) => {
         const { name, value } = e.target;
