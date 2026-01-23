@@ -6,7 +6,7 @@ const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
-        <nav className="sticky top-0 z-50 w-full flex justify-between items-center px-6 md:px-10 py-6 bg-white w-full relative">
+        <nav className="sticky top-0 z-50 w-full flex justify-between items-center px-6 md:px-10  bg-white w-full relative">
             {/* LOGO SECTION */}
             {/* <div className="relative inline-block">
                 <h2
