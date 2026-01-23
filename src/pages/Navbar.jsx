@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import logo from '/Logo.jpeg'
 
 
 const Navbar = () => {
@@ -7,15 +8,22 @@ const Navbar = () => {
     return (
         <nav className="sticky top-0 z-50 w-full flex justify-between items-center px-6 md:px-10 py-6 bg-white w-full relative">
             {/* LOGO SECTION */}
-            <div className="relative inline-block">
+            {/* <div className="relative inline-block">
                 <h2
                     className="text-1xl md:text-1xl lg:text-3xl font-black tracking-tighter italic text-stone-900 leading-tight"
                     style={{ fontFamily: "'Syne', sans-serif" }}
                 >
                     Ammie <span className="text-amber-500">Krispy Crunch</span>
                 </h2>
-                {/* Underline - hidden on mobile to save space */}
+         
                 <div className="hidden sm:block h-2 w-full bg-amber-200 mt-[-8px] rounded-full opacity-50 -rotate-1"></div>
+            </div> */}
+            <div style={{ width: '180px', maxWidth: '100%' }}>
+                <img
+                    src={logo}
+                    alt="Logo"
+                    style={{ width: '100%', height: 'auto' }}
+                />
             </div>
 
             {/* DESKTOP LINKS - Hidden on mobile (hidden), shown on medium screens (md:flex) */}

@@ -54,7 +54,6 @@ const ProductSection = () => {
                             One bite → pure satisfaction
                         </p>
                     </div>
-
                     <a
                         href={`https://wa.me/${whatsappNumber}?text=Hello!%20I'm%20interested%20in%20ordering%20Ammie%20Krispy%20Crunch`}
                         target="_blank"
@@ -100,7 +99,7 @@ const ProductSection = () => {
                                         className="w-full h-full object-cover drop-shadow-2xl"
                                     />
 
-                                  
+
                                     <div className="
                     absolute inset-0 pointer-events-none 
                     bg-gradient-to-r from-transparent via-white/30 to-transparent 
@@ -109,7 +108,7 @@ const ProductSection = () => {
                     opacity-0 group-hover:opacity-80 mix-blend-overlay
                   "/>
 
-                                    
+
                                     <div className="
                     absolute top-4 left-4 md:top-6 md:left-6
                     bg-white/90 backdrop-blur-md px-5 py-2.5 rounded-full
@@ -121,10 +120,10 @@ const ProductSection = () => {
                                         {product.price}
                                     </div>
 
-                                    
+
                                     <a
                                         href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-  `Hello! I'm interested in the ${product.name}. I saw it listed for ${product.price}. Is it still available?`)}`}
+                                            `Hello! I'm interested in the ${product.name}. I saw it listed for ${product.price}. Is it still available?`)}`}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className={`

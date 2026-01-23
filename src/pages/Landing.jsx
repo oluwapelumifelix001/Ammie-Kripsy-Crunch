@@ -36,7 +36,7 @@ const CrackerHero = () => {
                         </span>
                     </h1>
                     <p className="text-base md:text-lg max-w-md mx-auto md:mx-0 leading-relaxed text-stone-600">
-                        Ammie Kripsy Crunch is a proudly Nigerian snack brand that brings you delicious, well-packaged Northern-style sweetened kulikuli and other crunchy treats made with care and quality ingredients.
+                        Ammie Kripsy Crunch is a proudly made Nigerian snack brand that brings you delicious, well-packaged Northern-style sweetened kulikuli and other crunchy treats made with care and quality ingredients.
                     </p>
 
                     <div className="mt-10 flex flex-col sm:flex-row justify-center md:justify-start gap-4">
